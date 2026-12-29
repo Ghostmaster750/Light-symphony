@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.sjimpexllp.com/lighting",
+      "permanent": true
+    }
+  ]
+}
